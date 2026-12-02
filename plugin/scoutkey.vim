@@ -35,7 +35,7 @@ fun! ScoutKey()
 
 
     elseif char == 'h'
-        call LoadFile(g:dir_palettes . 'B.to')
+        call LoadFile(g:dir_palettes . '/B.to')
     elseif char == 'j'
         exe "normal! \<c-w>h"
         if &filetype == 'minibufexpl'
@@ -63,14 +63,14 @@ fun! ScoutKey()
     elseif char == 'n'
         echom "unused"
     elseif char == 'm'
-        call LoadFile(g:dir_palettes . 'A.to')
+        call LoadFile(g:dir_palettes . '/A.to')
     elseif char == ','
-        call LoadFile(g:dir_palettes . '0.to')
+        call LoadFile(g:dir_palettes . '/0.to')
     elseif char == '.'
         echom "unused"
     elseif char == '/'
         call LoadFile(g:dir_notes . '/_specials/timeLog.to')
-        "call SetupWorkspace(g:dir_palettes . '0.to', g:dir_palettes . 'A.to')
+        "call SetupWorkspace(g:dir_palettes . '/0.to', g:dir_palettes . '/A.to')
 
 
     " Keys for left hand

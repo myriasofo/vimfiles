@@ -210,7 +210,7 @@ endfunction
 
 function! s:addSpecialBufs(magiList)
     for l:tail in s:decantFiles
-        let l:path = g:dir_palettes . l:tail
+        let l:path = g:dir_palettes . '/' . l:tail
 
         if IsBufVisible(l:path)
             continue "If special bufs are visible, dont show in bottom list
@@ -223,7 +223,7 @@ endfunction
 function! s:addSpecialBufs2(magiList)
     " version 1
     "for tail in special
-    "  let path = fnamemodify(g:dir_palettes . tail, ':p')
+    "  let path = fnamemodify(g:dir_palettes . '/' . tail, ':p')
     "  call add(a:magiList, s:createStub(path, tail))
     "endfor
 
@@ -231,7 +231,7 @@ function! s:addSpecialBufs2(magiList)
     " version 2
     " Hard to tell what's going on
     "for tail in special
-    "  let path = fnamemodify(g:dir_palettes . tail, ':p')
+    "  let path = fnamemodify(g:dir_palettes . '/' . tail, ':p')
     "
     "  if IsBufVisible(path)
     "    call add(a:magiList, s:createStub(path, tail))
@@ -246,7 +246,7 @@ function! s:addSpecialBufs2(magiList)
     " version 3
     " Minimal. Might be all I need
     for tail in s:decantFiles
-        let path = fnamemodify(g:dir_palettes . tail, ':p')
+        let path = fnamemodify(g:dir_palettes . '/' . tail, ':p')
         if IsBufVisible(path)
             continue
         endif
