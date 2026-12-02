@@ -20,9 +20,9 @@
         set shellslash
         let g:dir_vim = expand('~/.vim')
         let g:dir_palettes = g:dir_notes . '/_specials/'
-        let g:dir_dev = expand('~/my/')
-        let g:dir_myPlugins = g:dir_dev . 'vimfiles/'
-        let g:dir_dotfiles = g:dir_dev . 'dotfiles'
+        let g:dir_dev = expand('~/my')
+        let g:dir_myPlugins = g:dir_dev . '/vimfiles'
+        let g:dir_dotfiles = g:dir_dev . '/dotfiles'
 
         if !exists('g:dir_notes') || !isdirectory(g:dir_notes)
             echom 'ERROR: In base .vimrc,  need "g:dir_notes", set to Notes folder'

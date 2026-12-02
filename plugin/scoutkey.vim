@@ -10,7 +10,7 @@ fun! ScoutKey()
         " Open up vimrc
         if expand('%:t') != 'vimrc'
             if exists("g:dir_myPlugins")
-                exe 'edit '.g:dir_myPlugins.'plugin/vimrc'
+                exe 'edit '.g:dir_myPlugins.'/plugin/vimrc'
             else
                 edit ~/vimrc
             endif

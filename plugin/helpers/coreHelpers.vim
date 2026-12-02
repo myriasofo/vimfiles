@@ -340,7 +340,7 @@ endfunction
         call delete(expand(g:dir_vim . "/session/default.vim"))
         call delete(expand(g:dir_vim . "/session/default.vim.lock"))
         let g:session_autosave = 'no'
-        exe 'source '.g:dir_myPlugins.'plugin/vimrc'
+        exe 'source '.g:dir_myPlugins.'/plugin/vimrc'
         "let g:session_autoload = 'no'
     endfun
 
