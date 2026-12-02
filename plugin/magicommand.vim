@@ -41,7 +41,7 @@ function! s:layoutVisibleBufs(bufNums)
     endif
 
     "call s:addGlasBufs(magiList)
-    call s:addSpecialBufs(magiList)
+    "call s:addSpecialBufs(magiList)
     call s:addBufs(magiList, l:hiddenBufs)
     call s:addConflictsFromDropbox(magiList)
 
