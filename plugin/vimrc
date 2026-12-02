@@ -18,27 +18,22 @@
 
     " Define core directory paths
         set shellslash
-
-        if !exists('g:dir_notes')
-            echom 'NOTE: Please set "g:dir_notes" to valid folder'
-            finish
-        endif
-
         let g:dir_vim = expand('~/.vim/')
         let g:dir_palettes = g:dir_notes . '/_specials/'
         let g:dir_dev = expand('~/my/')
         let g:dir_myPlugins = g:dir_dev . 'vimfiles/'
-        let g:dir_dotfiles = g:dir_dev . 'dotfiles/'
-        let g:sketch_filename = g:dir_dotfiles . 'utils/_sketch.py'
-        let g:analyzeTimeLog_filename = g:dir_dotfiles . 'utils/analyzeTimeLog.py'
+        let g:dir_dotfiles = g:dir_dev . 'dotfiles'
 
-        if !isdirectory(g:dir_myPlugins)
-            echom 'NOTE: Please set "g:dir_myPlugins" to valid folder'
+        if !exists('g:dir_notes') || !isdirectory(g:dir_notes)
+            echom 'ERROR: In base .vimrc,  need "g:dir_notes", set to Notes folder'
             finish
         endif
 
-
         " Add my personal plugins
+        if !isdirectory(g:dir_myPlugins)
+            echom 'ERROR: Need folder for my plugins'
+            finish
+        endif
         let &runtimepath .= ',' . g:dir_myPlugins
 
     " Use vundle to manage plugins

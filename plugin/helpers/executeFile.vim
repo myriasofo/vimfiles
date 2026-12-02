@@ -11,8 +11,8 @@ function! ExecuteCurrentFile()
 
     elseif &filetype == 'todo' && expand('%:t') == 'timeLog.to'
         write
-        let cmd = 'source ' . g:dir_dotfiles . 'utils/.venv/bin/activate' .
-            \ ' && python3 ' . g:analyzeTimeLog_filename . ' -fromtimelog'
+        let cmd = 'source ' . g:dir_dotfiles . '/utils/.venv/bin/activate' .
+            \ ' && python3 ' . g:dir_dotfiles . '/utils/analyzeTimeLog.py -fromtimelog'
         exe '!'.cmd
 
     elseif &filetype == 'vim'
