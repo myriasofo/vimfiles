@@ -4,7 +4,7 @@
 let g:magiLayoutMode = 2
 let s:leftPadding = 4
 let s:minimumWidth = 7
-let s:glasConfigLocation = g:dir_notes . '_configs/glas.to'
+let s:glasConfigLocation = g:dir_notes . '/_configs/glas.to'
 let s:hotkeysToBufPaths = {}
 let s:decantFiles = [
     \'A.to',

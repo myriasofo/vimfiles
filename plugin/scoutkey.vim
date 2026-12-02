@@ -69,7 +69,7 @@ fun! ScoutKey()
     elseif char == '.'
         echom "unused"
     elseif char == '/'
-        call LoadFile(g:dir_notes . '_specials/timeLog.to')
+        call LoadFile(g:dir_notes . '/_specials/timeLog.to')
         "call SetupWorkspace(g:dir_palettes . '0.to', g:dir_palettes . 'A.to')
 
 

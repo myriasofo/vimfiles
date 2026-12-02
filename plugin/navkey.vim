@@ -307,7 +307,7 @@ endfun
 
 
 " Settings
-let g:NavKey_configLocation = g:dir_notes . '_configs/navkey.to'
+let g:NavKey_configLocation = g:dir_notes . '/_configs/navkey.to'
 "let g:NavKey_jumpKeys = 'abcdefghijklmnopqrstuvwxyz0123456789'
 "let g:NavKey_jumpKeys = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789'
 let g:NavKey_jumpKeys = 'abcdefghijmnopqrstuvwxyz'

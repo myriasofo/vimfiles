@@ -16,7 +16,7 @@
     let s:PADDING_LEFT = '  '
 
     " Settings
-    let g:Spacework#configLocation = g:dir_notes . '_configs/spacework.to'
+    let g:Spacework#configLocation = g:dir_notes . '/_configs/spacework.to'
     let s:jumpKeysAvailable = 'abcdefghijmnopqrstuvwxyz123'
 
 fun! Spacework()
