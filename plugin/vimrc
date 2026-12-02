@@ -18,7 +18,7 @@
 
     " Define core directory paths
         set shellslash
-        let g:dir_vim = expand('~/.vim/')
+        let g:dir_vim = expand('~/.vim')
         let g:dir_palettes = g:dir_notes . '/_specials/'
         let g:dir_dev = expand('~/my/')
         let g:dir_myPlugins = g:dir_dev . 'vimfiles/'
@@ -40,8 +40,8 @@
         " Vundle begin
             set nocompatible
             filetype off
-            let dir_vundle = g:dir_vim . 'bundle/'
-            let &runtimepath .= ',' . dir_vundle . 'Vundle.vim'
+            let dir_vundle = g:dir_vim . '/bundle/'
+            let &runtimepath .= ',' . dir_vundle . '/Vundle.vim'
             try
                 call vundle#begin(dir_vundle)
             catch
@@ -160,19 +160,19 @@
 
             " Save history of commands (note: commands, not undo)
                 if !has('nvim')
-                    let &viminfo .= ',n' . g:dir_vim . 'viminfo'
+                    let &viminfo .= ',n' . g:dir_vim . '/viminfo'
                     set history=100
                 endif
 
             " File backups + swaps
-                let &directory = g:dir_vim . 'swaps'
+                let &directory = g:dir_vim . '/swaps'
                 if !isdirectory(&directory)
                     call mkdir(&directory, "p")
                 endif
 
                 set nobackup
                 set nowritebackup
-                "let &backupdir = g:dir_vim . 'backups'
+                "let &backupdir = g:dir_vim . '/backups'
                 "if !isdirectory(&backupdir)
                 "    call mkdir(&backupdir, "p")
                 "endif
@@ -867,7 +867,7 @@
                 let g:session_autosave = 'no'
                 let g:session_autoload = 'no'
             endif
-            let g:session_directory = g:dir_vim . 'session'
+            let g:session_directory = g:dir_vim . '/session'
 
             "au VimLeavePre * MBEClose "redundant with tempBuffers
             au VimLeavePre * call setqflist([]) "So session.vim doesn't save quickfix list
